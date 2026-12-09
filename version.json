@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
+  "versionCode": 6,
   "versionName": "1.0.4",
   "apkUrl": "https://github.com/kasepta/instant-leads-release/releases/latest/download/app-release.apk",
-  "changelog": "Fix Sistem Login, Adjusment Sales Score, Reset Score, Improvement"
+  "changelog": "Notification Fix"
 }
