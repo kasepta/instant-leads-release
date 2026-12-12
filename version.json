@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.1.0",
+  "versionCode": 9,
+  "versionName": "1.1.1",
   "apkUrl": "https://github.com/kasepta/instant-leads-release/releases/latest/download/app-release.apk",
-  "changelog": "• Mengubah nama lead\n• Melihat detail lead saat dipilih\n• Menambahkan catatan pada lead\n• Tab laporan untuk sales\n• Perbaikan sesi login\n• Dan Lainnya"
+  "changelog": "• Fix Banner Notification\n• New Tab UI Desain\n• Option Routing for Admin\n• Laporan Admin"
 }
