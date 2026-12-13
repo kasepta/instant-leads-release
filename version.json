@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.1.1",
+  "versionCode": 10,
+  "versionName": "1.1.2",
   "apkUrl": "https://github.com/kasepta/instant-leads-release/releases/latest/download/app-release.apk",
-  "changelog": "• Fix Banner Notification\n• New Tab UI Desain\n• Option Routing for Admin\n• Laporan Admin"
+  "changelog": "• Christmas Theme\n• Fix Lupa Password\n• Fix Random Distribusi\n• Admin dan Sales bisa mengganti nama\n• Menambahkan Pilih untuk status Cold/Hold dan dapat di routing/lempar ke sales\n• Menghilangkan Button ubah status saat sedang routing\n• Mode Distribusi baru (Lead Terbuka) Siapa cepat dia dapat."
 }
