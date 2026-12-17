@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.1.4",
+  "versionCode": 13,
+  "versionName": "1.2.0",
   "apkUrl": "https://github.com/kasepta/instant-leads-release/releases/latest/download/app-release.apk",
-  "changelog": "• Support Multi Project (Beralih ke proyek lain dengan mudah)\n• Perbaikan Bug"
+  "changelog": "• Master Admin bisa menerima leads\n• Log Activity pada detail lead\n• Export Log Activity\n• Kustom Nama sumber hingga 5 Nama\n• Tombol Input Leads kini tetap diam\n• Arsipkan Leads\n• Kolom Pencarian Lead dari nama/nomor\n• Nama Proyek Tampil di Header"
 }
