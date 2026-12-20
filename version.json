@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "1.2.3",
+  "versionCode": 17,
+  "versionName": "1.2.4",
   "apkUrl": "https://github.com/kasepta/instant-leads-release/releases/latest/download/app-release.apk",
-  "changelog": "• Session Login Improvement"
+  "changelog": "• Automatic updates\n• Bug fixes\n• Full Screen Notification\n• Multi Project Improvement Meta Form\n• Rename Project"
 }
